@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Local environment
+.env
+
+# Large/raw datasets
+data/raw/
+*.csv
+
+# SHAP / temporary outputs
+outputs/
+reports/
+
+# Model experiments
+models/*.tmp
